@@ -1,0 +1,74 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001559 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250407T122335_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250407T123710_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250407T124917_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T144231_obj-1ddvcgc_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T144231_obj-1rr4pt0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T144231_obj-1th8pnp_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T144231_obj-yoxrm1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T144639_obj-17dq2cy_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T144639_obj-1d3yzrk_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T144639_obj-1uxt9da_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T144639_obj-vk48l2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145053_obj-1s6zt50_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145053_obj-cjfe35_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145053_obj-ir3tw_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145053_obj-xlxmm1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145506_obj-1g6yvgp_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145506_obj-1mf6t95_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145506_obj-cl7gud_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145506_obj-jk1jg6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145933_obj-1b28maf_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145933_obj-athc1p_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145933_obj-ltl1gm_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T145933_obj-tm1o89_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T150418_obj-1r0xisj_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T150418_obj-1siez26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T150418_obj-1u4iqe_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250531T150418_obj-y8eaeu_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250609T142205_obj-1eh3nt6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250609T142205_obj-er6wkz_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250609T142205_obj-uswqeg_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250609T142205_obj-vhoy2q_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250609T145026_obj-1b6m53t_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250609T145026_obj-1kjkhk_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250609T145026_obj-rmwlmq_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001559/sub-582364L/sub-582364L_ses-20250609T145026_obj-xl1nri_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 35)
+Registered 35 of 35 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001559 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001559/001559/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001559/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
