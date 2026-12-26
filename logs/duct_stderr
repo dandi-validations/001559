@@ -1,0 +1,67 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:42:06,945 [    INFO] Validating 35 files
+2026-12-26 13:42:17,775 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:18,559 [    INFO] [1/35] sub-582364L/sub-582364L_ses-20250531T144231_obj-yoxrm1_ophys.nwb: 1 issue
+2026-12-26 13:42:18,549 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:18,579 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:18,948 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:18,982 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:19,234 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:19,242 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:19,323 [    INFO] [2/35] sub-582364L/sub-582364L_ses-20250531T145933_obj-athc1p_ophys.nwb: 1 issue
+2026-12-26 13:42:19,346 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:19,365 [    INFO] [3/35] sub-582364L/sub-582364L_ses-20250407T123710_ophys.nwb: 1 issue
+2026-12-26 13:42:19,583 [    INFO] [4/35] sub-582364L/sub-582364L_ses-20250531T144639_obj-vk48l2_ophys.nwb: 1 issue
+2026-12-26 13:42:19,693 [    INFO] [5/35] sub-582364L/sub-582364L_ses-20250531T145933_obj-tm1o89_ophys.nwb: 1 issue
+2026-12-26 13:42:19,826 [    INFO] [6/35] sub-582364L/sub-582364L_ses-20250531T145053_obj-ir3tw_ophys.nwb: 1 issue
+2026-12-26 13:42:19,886 [    INFO] [7/35] sub-582364L/sub-582364L_ses-20250609T145026_obj-xl1nri_ophys.nwb: 2 issues
+2026-12-26 13:42:20,003 [    INFO] [8/35] sub-582364L/sub-582364L_ses-20250531T150418_obj-1u4iqe_ophys.nwb: 1 issue
+2026-12-26 13:42:20,972 [    INFO] [9/35] sub-582364L/sub-582364L_ses-20250531T144639_obj-1d3yzrk_ophys.nwb: 1 issue
+2026-12-26 13:42:21,861 [    INFO] [10/35] sub-582364L/sub-582364L_ses-20250609T145026_obj-1kjkhk_ophys.nwb: 2 issues
+2026-12-26 13:42:21,899 [    INFO] [11/35] sub-582364L/sub-582364L_ses-20250531T145506_obj-jk1jg6_ophys.nwb: 1 issue
+2026-12-26 13:42:22,218 [    INFO] [12/35] sub-582364L/sub-582364L_ses-20250531T145053_obj-xlxmm1_ophys.nwb: 1 issue
+2026-12-26 13:42:22,354 [    INFO] [13/35] sub-582364L/sub-582364L_ses-20250531T144231_obj-1rr4pt0_ophys.nwb: 1 issue
+2026-12-26 13:42:22,437 [    INFO] [14/35] sub-582364L/sub-582364L_ses-20250531T145506_obj-1g6yvgp_ophys.nwb: 1 issue
+2026-12-26 13:42:22,565 [    INFO] [15/35] sub-582364L/sub-582364L_ses-20250407T122335_ophys.nwb: 1 issue
+2026-12-26 13:42:22,843 [    INFO] [16/35] sub-582364L/sub-582364L_ses-20250531T145053_obj-cjfe35_ophys.nwb: 1 issue
+2026-12-26 13:42:23,492 [    INFO] [17/35] sub-582364L/sub-582364L_ses-20250407T124917_ophys.nwb: 1 issue
+2026-12-26 13:42:24,303 [    INFO] [18/35] sub-582364L/sub-582364L_ses-20250609T142205_obj-vhoy2q_ophys.nwb: 2 issues
+2026-12-26 13:42:24,501 [    INFO] [19/35] sub-582364L/sub-582364L_ses-20250531T150418_obj-1siez26_ophys.nwb: 1 issue
+2026-12-26 13:42:24,679 [    INFO] [20/35] sub-582364L/sub-582364L_ses-20250531T145933_obj-ltl1gm_ophys.nwb: 1 issue
+2026-12-26 13:42:24,903 [    INFO] [21/35] sub-582364L/sub-582364L_ses-20250531T145933_obj-1b28maf_ophys.nwb: 1 issue
+2026-12-26 13:42:24,984 [    INFO] [22/35] sub-582364L/sub-582364L_ses-20250609T145026_obj-1b6m53t_ophys.nwb: 2 issues
+2026-12-26 13:42:25,057 [    INFO] [23/35] sub-582364L/sub-582364L_ses-20250531T150418_obj-1r0xisj_ophys.nwb: 1 issue
+2026-12-26 13:42:25,430 [    INFO] [24/35] sub-582364L/sub-582364L_ses-20250531T145053_obj-1s6zt50_ophys.nwb: 1 issue
+2026-12-26 13:42:25,880 [    INFO] [25/35] sub-582364L/sub-582364L_ses-20250609T142205_obj-uswqeg_ophys.nwb: 2 issues
+2026-12-26 13:42:26,854 [    INFO] [26/35] sub-582364L/sub-582364L_ses-20250531T150418_obj-y8eaeu_ophys.nwb: 1 issue
+2026-12-26 13:42:27,053 [    INFO] [27/35] sub-582364L/sub-582364L_ses-20250609T145026_obj-rmwlmq_ophys.nwb: 2 issues
+2026-12-26 13:42:27,192 [    INFO] [28/35] sub-582364L/sub-582364L_ses-20250531T144639_obj-1uxt9da_ophys.nwb: 1 issue
+2026-12-26 13:42:27,359 [    INFO] [29/35] sub-582364L/sub-582364L_ses-20250609T142205_obj-1eh3nt6_ophys.nwb: 2 issues
+2026-12-26 13:42:27,404 [    INFO] [30/35] sub-582364L/sub-582364L_ses-20250531T145506_obj-cl7gud_ophys.nwb: 1 issue
+2026-12-26 13:42:27,635 [    INFO] [31/35] sub-582364L/sub-582364L_ses-20250531T144639_obj-17dq2cy_ophys.nwb: 1 issue
+2026-12-26 13:42:27,805 [    INFO] [32/35] sub-582364L/sub-582364L_ses-20250531T144231_obj-1ddvcgc_ophys.nwb: 1 issue
+2026-12-26 13:42:28,180 [    INFO] [33/35] sub-582364L/sub-582364L_ses-20250531T144231_obj-1th8pnp_ophys.nwb: 1 issue
+2026-12-26 13:42:29,046 [    INFO] [34/35] sub-582364L/sub-582364L_ses-20250531T145506_obj-1mf6t95_ophys.nwb: 1 issue
+2026-12-26 13:42:29,105 [    INFO] [35/35] sub-582364L/sub-582364L_ses-20250609T142205_obj-er6wkz_ophys.nwb: 2 issues
+2026-12-26 13:42:30,280 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 78
+By severity:
+  WARNING: 43
+  INFO: 35
+By validator:
+  nwbinspector: 43
+  dandi: 35
+By standard:
+  N/A: 43
+  DANDI-LAYOUT: 35
+2026-12-26 13:42:30,281 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.42.04Z-4629.log
+2026-12-26 13:42:31,002 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.42.30Z-13928.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
